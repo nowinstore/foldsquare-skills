@@ -32,7 +32,6 @@ Or copy `skills/foldsquare-catalogs` into your agent's skills folder.
 
 - [Foldsquare](https://www.nowinstore.com/foldsquare)
 - [Help center](https://help.nowinstore.com/portal/en/kb/foldsquare)
-- [Foldsquare on Smithery](https://smithery.ai/servers/nowinstore/foldsquare)
 
 ## License
 
